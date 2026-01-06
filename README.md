@@ -56,6 +56,6 @@ First, you need to add my bucket:
 
 Next simply run:
  
-    scoop install bmpv
+    scoop install bfly
 
 If you don't want to use `scoop` you can simply download the executable from the release page and extract it somewhere in your path.
